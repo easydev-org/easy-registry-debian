@@ -3,7 +3,7 @@ module github.com/easydev-org/easy-registry-debian
 go 1.26.5
 
 require (
-	github.com/easydev-org/easy-registry/core v0.1.0
+	github.com/easydev-org/easy-registry/core v0.2.0
 	github.com/ulikunitz/xz v0.5.18
 )
 
